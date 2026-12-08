@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -67,21 +67,37 @@
                 <div class="form-row">
                     <div>
                         <label for="name">Your Name</label>
-                        <input type="text" id="name" placeholder="Full Name">
+                        <input 
+                            type="text" 
+                            id="name" 
+                            placeholder="Full Name" 
+                            required
+                        >
                     </div>
 
                     <div>
                         <label for="email">Your Email</label>
-                        <input type="email" id="email" placeholder="Email Address">
+                        <input 
+                            type="email" 
+                            id="email" 
+                            placeholder="Email Address" 
+                            required
+                        >
                     </div>
                 </div>
 
                 <label for="phone">Phone Number</label>
-                <input type="tel" id="phone" placeholder="Phone Number">
+                <input 
+                    type="tel" 
+                    id="phone" 
+                    placeholder="Phone Number" 
+                    required
+                >
 
                 <label for="service">Select Service</label>
 
-                <select id="service">
+                <select id="service" required>
+                    <option value="" disabled selected>Select a service</option>
                     <option>Building Construction</option>
                     <option>Architecture Design</option>
                     <option>Interior Design</option>
@@ -89,9 +105,16 @@
                 </select>
 
                 <label for="message">Your Message</label>
-                <textarea id="message" rows="6" placeholder="Write your message"></textarea>
 
-                <h4>Send Message →</h4>
+                <textarea 
+                    id="message" 
+                    rows="6" 
+                    placeholder="Write your message" 
+                    required
+                ></textarea>
+
+                <button class="btn">Send Message →</button>
+
             </form>
 
         </div>
@@ -99,14 +122,25 @@
 
     <section class="section">
         <div class="container split-grid">
-            <img class="section-image" src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1000" alt="Office">
+
+            <img 
+                class="section-image" 
+                src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1000" 
+                alt="Office"
+            >
 
             <div>
                 <span class="subtitle">OUR OFFICE</span>
                 <h2>VISIT OUR <span>OFFICE.</span></h2>
-                <p>Meet our team and discuss your ideas in a professional environment.</p>
+
+                <p>
+                    Meet our team and discuss your ideas 
+                    in a professional environment.
+                </p>
+
                 <a href="team.html" class="btn">Meet The Team →</a>
             </div>
+
         </div>
     </section>
 
@@ -114,25 +148,31 @@
 
 <footer>
     <div class="container footer-grid">
+
         <div>
             <a href="index.html" class="logo">CONSTRUCT<span>URO.</span></a>
             <p>Building your future.</p>
         </div>
+
         <div>
             <h3>Quick Links</h3>
             <a href="index.html">Home</a>
             <a href="services.html">Services</a>
         </div>
+
         <div>
             <h3>Information</h3>
             <a href="project.html">Projects</a>
             <a href="faq.html">FAQ</a>
         </div>
+
         <div>
-            <button type="submit" class="btn">Send Message →</button>
+            <h3>Contact</h3>
             <p>info@example.com</p>
         </div>
+
     </div>
+
     <div class="copyright">© 2026 Constructuro.</div>
 </footer>
 
